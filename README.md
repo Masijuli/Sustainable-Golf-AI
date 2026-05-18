@@ -122,6 +122,12 @@ The game window should open automatically.
 
 ---
 
+### Connection to the Common Good
+
+This project connects to the University of St. Thomas mission for the common good by promoting environmental awareness and sustainability education through interactive gameplay. The game encourages players to think about environmental issues such as renewable energy, pollution, and climate change while engaging with artificial intelligence concepts and software development.
+
+---
+
 ## My Contributions
 
 My contributions to this project included:
